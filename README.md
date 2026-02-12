@@ -50,9 +50,18 @@ Languages:
 ![visualisation](https://github.com/Shashankdotio/FactCheckr/blob/main/snapshots/visualisation.png)
 ## Doubts?
 
+## Doubts?
+
 ### Feel free to drop a text  
 <p align="left">
-<a href="https://www.linkedin.com/in/shashankkamble97" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="shashankkamble97" height="30" width="40" /></a>
+  <a href="https://www.linkedin.com/in/shashankkamble97" target="_blank">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" />
+  </a>
+  
+  <a href="mailto:shashankvsdb@gmail.com" target="_blank">
+    <img align="center" src="https://cdn-icons-png.flaticon.com/512/281/281769.png" alt="email" height="30" width="30" />
+  </a>
+</p>
 
 
 ##
